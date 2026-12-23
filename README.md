@@ -5,7 +5,7 @@ Análisis de riesgo de morosidad con SQL, Python y Power BI
 
 Proyecto de análisis de datos con **SQL (MySQL)**, **Python** y **Power BI** que identifica qué perfiles de clientes tienen mayor tasa de mora en una entidad financiera.
 
-[`PDF dashboard.pdf`](https://github.com/DoustinDonoso/proyecto-riesgo-morosidad/blob/main/docs/dashboard.pdf) 
+[`PDF dashboard.pdf`](https://github.com/DoustinDonoso/proyecto-riesgo-morosidad/blob/main/docs/PDF%20dashboard.pdf)
 
 ## Objetivo
 
