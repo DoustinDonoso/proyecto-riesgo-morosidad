@@ -5,8 +5,7 @@ Análisis de riesgo de morosidad con SQL, Python y Power BI
 
 Proyecto de análisis de datos con **SQL (MySQL)**, **Python** y **Power BI** que identifica qué perfiles de clientes tienen mayor tasa de mora en una entidad financiera.
 
-![Página 1 del dashboard](docs/img/dashboard_pagina1.png)
-![Página 2 del dashboard](docs/img/dashboard_pagina2.png)
+[`PDF dashboard.pdf`](https://github.com/DoustinDonoso/proyecto-riesgo-morosidad/blob/main/docs/dashboard.pdf) 
 
 ## Objetivo
 
@@ -48,7 +47,7 @@ docs/        Resumen ejecutivo, PDF del dashboard e imágenes
 | Zonas con mayor mora (con al menos 100 clientes) | Las más altas: Loreto (93.2%), Piura (85.3%) e Ica (78.3%). Las más bajas: Arequipa (55.9%) y Lima (67.4%). |
 | Clientes sin historial financiero | 79.9% en quienes no tienen historial (1,830 clientes) frente a 67.8% en quienes sí lo tienen (6,569). |
 
-El detalle está en el [resumen ejecutivo](docs/resumen_ejecutivo.pdf).
+El detalle está en el [resumen ejecutivo](docs/Resumen%20ejecutivo.pdf).
 
 ## Limitaciones
 
