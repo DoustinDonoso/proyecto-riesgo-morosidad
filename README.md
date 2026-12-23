@@ -40,12 +40,13 @@ docs/        Resumen ejecutivo, PDF del dashboard e imágenes
 
 | Pregunta | Hallazgo |
 |---|---|
-| Tasa de mora general | [tu cifra]% |
-| Nivel educativo | [por ejemplo: la mora es X% en universitarios y Y% en secundaria] |
-| Tipo de vivienda | [tu hallazgo con cifras] |
-| Edad e ingreso | [tu hallazgo con cifras] |
-| Zonas con mayor mora (con al menos 100 clientes) | [zona y tasa] |
-| Clientes sin historial financiero | [X% frente a Y% de los clientes con historial] |
+| Tasa de mora general | 5,915 de 8,399 clientes están en mora: 70.4% |
+| Nivel educativo | La mora es de 64.0% en universitarios, frente a 79.1% en técnicos y 80.5% en secundaria. “Sin educación” (66.7%) tiene solo 42 clientes |
+| Tipo de vivienda | 65.6% en quienes tienen vivienda propia, 72.1% en vivienda familiar y 79.4% en alquilada |
+| Edad  | Baja con la edad: 85.5% entre 20 y 24 años, 71.5% entre 25 y 34, 68.6% entre 35 y 49, y 62.5% a partir de los 50. |
+| Ingreso | Baja al subir el ingreso: 85.1% con menos de 1,200, 74.2% entre 1,200 y 2,999, 64.1% entre 3,000 y 5,999 y 55.9% con 6,000 o más. |
+| Zonas con mayor mora (con al menos 100 clientes) | Las más altas: Loreto (93.2%), Piura (85.3%) e Ica (78.3%). Las más bajas: Arequipa (55.9%) y Lima (67.4%). |
+| Clientes sin historial financiero | 79.9% en quienes no tienen historial (1,830 clientes) frente a 67.8% en quienes sí lo tienen (6,569). |
 
 El detalle está en el [resumen ejecutivo](docs/resumen_ejecutivo.pdf).
 
