@@ -4,7 +4,7 @@ Esta carpeta reúne los documentos con los que se comunican los resultados del p
 
 ## Empieza por aquí
 
-**Si tienes dos minutos, lee el [resumen ejecutivo](./Resumen%20ejecutivo.pdf).** En una sola página encontrarás el objetivo, los hallazgos clave, los gráficos, las recomendaciones y las limitaciones del análisis.
+**Si tienes dos minutos, lee el resumen ejecutivo** En una sola página encontrarás el objetivo, los hallazgos clave, los gráficos, las recomendaciones y las limitaciones del análisis.
 
 [![Vista previa del resumen ejecutivo](./img/Resumen%20ejecutivo_preview.png)](./Resumen%20ejecutivo.pdf)
 
@@ -15,7 +15,7 @@ Esta carpeta reúne los documentos con los que se comunican los resultados del p
 | Archivo | Qué es | Para quién |
 |---|---|---|
 | [`Resumen_ejecutivo.pdf`](./Resumen%20ejecutivo.pdf) | Resumen de una página (A4) con objetivo, hallazgos, gráfico de mora por ingreso, comparación de segmentos, concentración por zona, recomendaciones y limitaciones. | Quien quiera entender el análisis sin ver código. |
-| [`dashboard.pdf`](./PDF%20dashboard.pdf) | Exportación del dashboard de Power BI (2 páginas): resumen general y zonas e historial financiero. | Quien quiera ver las visualizaciones sin abrir Power BI. |
+| [`PDF dashboard.pdf`](./PDF%20dashboard.pdf) | Exportación del dashboard de Power BI (2 páginas): resumen general y zonas e historial financiero. | Quien quiera ver las visualizaciones sin abrir Power BI. |
 
 ## El análisis en 30 segundos
 
