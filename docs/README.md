@@ -4,9 +4,9 @@ Esta carpeta reúne los documentos con los que se comunican los resultados del p
 
 ## Empieza por aquí
 
-**Si tienes dos minutos, lee el [resumen ejecutivo](resumen_ejecutivo.pdf).** En una sola página encontrarás el objetivo, los hallazgos clave, los gráficos, las recomendaciones y las limitaciones del análisis.
+**Si tienes dos minutos, lee el [resumen ejecutivo](./Resumen%20ejecutivo.pdf).** En una sola página encontrarás el objetivo, los hallazgos clave, los gráficos, las recomendaciones y las limitaciones del análisis.
 
-[![Vista previa del resumen ejecutivo](img/resumen_ejecutivo_preview.png)](resumen_ejecutivo.pdf)
+[![Vista previa del resumen ejecutivo](./img/Resumen%20ejecutivo_preview.png)](./Resumen%20ejecutivo.pdf)
 
 *Haz clic en la imagen para abrir el PDF.*
 
@@ -14,8 +14,8 @@ Esta carpeta reúne los documentos con los que se comunican los resultados del p
 
 | Archivo | Qué es | Para quién |
 |---|---|---|
-| [`resumen_ejecutivo.pdf`](resumen_ejecutivo.pdf) | Resumen de una página (A4) con objetivo, hallazgos, gráfico de mora por ingreso, comparación de segmentos, concentración por zona, recomendaciones y limitaciones. | Quien quiera entender el análisis sin ver código. |
-| [`dashboard.pdf`](dashboard.pdf) | Exportación del dashboard de Power BI (2 páginas): resumen general y zonas e historial financiero. | Quien quiera ver las visualizaciones sin abrir Power BI. |
+| [`Resumen_ejecutivo.pdf`](./Resumen%20ejecutivo.pdf) | Resumen de una página (A4) con objetivo, hallazgos, gráfico de mora por ingreso, comparación de segmentos, concentración por zona, recomendaciones y limitaciones. | Quien quiera entender el análisis sin ver código. |
+| [`dashboard.pdf`](./PDF%20dashboard.pdf) | Exportación del dashboard de Power BI (2 páginas): resumen general y zonas e historial financiero. | Quien quiera ver las visualizaciones sin abrir Power BI. |
 
 ## El análisis en 30 segundos
 
@@ -23,12 +23,12 @@ Esta carpeta reúne los documentos con los que se comunican los resultados del p
 - **El ingreso separa el riesgo.** La mora baja de 85.1% (ingreso menor a 1,200) a 55.9% (ingreso de 6,000 o más).
 - **El score no basta.** Aun con score mayor a 215, el 56.8% de los clientes está en mora.
 
-¿Quieres saber qué perfiles tienen más riesgo, dónde se concentra y qué se recomienda hacer? **Continúa con el [resumen ejecutivo](resumen_ejecutivo.pdf).**
+¿Quieres saber qué perfiles tienen más riesgo, dónde se concentra y qué se recomienda hacer? **Continúa con el [resumen ejecutivo](./Resumen%20ejecutivo.pdf).**
 
 ## Cómo seguir explorando el proyecto
 
-1. Lee el [resumen ejecutivo](resumen_ejecutivo.pdf).
-2. Revisa las visualizaciones en [`dashboard.pdf`](dashboard.pdf).
+1. Lee el [resumen ejecutivo](./Resumen%20ejecutivo.pdf).
+2. Revisa las visualizaciones en [`PDF dashboard.pdf`](./PDF%20dashboard.pdf).
 3. Mira las consultas que respaldan cada cifra en [`../sql/`](../sql/).
 4. Abre el dashboard interactivo en [`../powerbi/`](../powerbi/).
 5. Consulta la réplica del análisis en Python en [`../notebooks/`](../notebooks/).
